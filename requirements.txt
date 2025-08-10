@@ -1,0 +1,13 @@
+numpy
+tensorflow
+keras
+opencv-python
+scikit-learn
+torch
+torchvision
+matplotlib
+pillow
+pyautogui
+pyyaml
+tqdm
+imageio
